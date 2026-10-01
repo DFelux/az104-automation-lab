@@ -68,4 +68,4 @@ Windows PowerShell 5.1 (`Documents\WindowsPowerShell\Modules`) und PowerShell 7 
 
 ## Lernbezug
 
-Die Dateien decken die Kernbereiche von AZ-104 ab: Identitaet/RBAC, Governance durch Tags und Ressourcengruppen, Storage, virtuelle Netzwerke, VMs, Netzwerksicherheit (NSG) sowie Monitoring. Fuer Themen wie Azure Policy, Backup, Load Balancer und Entra-Gruppen dienen sie als Ausgangspunkt und koennen nach derselben Struktur erweitert werden.
+Die Dateien decken die Kernbereiche von AZ-104 ab: Identitaet/RBAC, Governance durch Tags und Ressourcengruppen, Storage, virtuelle Netzwerke, VMs, Netzwerksicherheit (NSG) sowie Monitoring. Für Themen wie Azure Policy, Backup, Load Balancer und Entra-Gruppen dienen sie als Ausgangspunkt und können nach derselben Struktur erweitert werden.
